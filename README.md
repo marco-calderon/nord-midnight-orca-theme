@@ -38,6 +38,14 @@ Each theme comes with matching terminal colors.
 
 ![Nord Midnight Frameless Light in Orca: sidebars, editor and terminal as panels without divider lines, on a darker frame](images/frameless-light.png)
 
+**Nord Midnight Frameless chat**
+
+![Nord Midnight Frameless on an Orca chat with Claude: a message, tool activity with a diff, inline code, a code block and a link](images/chat-frameless-dark.png)
+
+**Nord Midnight Frameless Light chat**
+
+![Nord Midnight Frameless Light on an Orca chat with Claude: a message, tool activity with a diff, inline code, a code block and a link](images/chat-frameless-light.png)
+
 ## Install
 
 In Orca, open Settings → Plugins, search for **Nord Midnight** and install it. Then choose **Nord Midnight**, **Nord Midnight Light** or one of the Frameless themes in Settings → Appearance. The matching terminal colors are offered alongside each theme.
