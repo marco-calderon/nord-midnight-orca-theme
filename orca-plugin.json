@@ -22,9 +22,19 @@
         "path": "themes/dark.json"
       },
       {
+        "id": "nord-midnight-frameless",
+        "title": "Nord Midnight Frameless",
+        "path": "themes/dark-frameless.json"
+      },
+      {
         "id": "nord-midnight-light",
         "title": "Nord Midnight Light",
         "path": "themes/light.json"
+      },
+      {
+        "id": "nord-midnight-frameless-light",
+        "title": "Nord Midnight Frameless Light",
+        "path": "themes/light-frameless.json"
       }
     ],
     "terminalThemes": [
@@ -64,6 +74,16 @@
       "path": "images/chat-light.png",
       "alt": "Nord Midnight Light on an Orca chat with Claude: a message, tool activity with a diff, inline code, a code block and a link",
       "caption": "Nord Midnight Light chat"
+    },
+    {
+      "path": "images/frameless-dark.png",
+      "alt": "Nord Midnight Frameless in Orca: sidebars, editor and terminal as panels without divider lines, on a darker frame",
+      "caption": "Nord Midnight Frameless"
+    },
+    {
+      "path": "images/frameless-light.png",
+      "alt": "Nord Midnight Frameless Light in Orca: sidebars, editor and terminal as panels without divider lines, on a darker frame",
+      "caption": "Nord Midnight Frameless Light"
     }
   ]
 }

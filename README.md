@@ -8,6 +8,7 @@ Nord Midnight is based on [Nord for Orca](https://github.com/stablyai/orca-plugi
 
 - **Nord Midnight** (dark): Nord's text, syntax and accent colors on one deep background, `#1C1E21`, for the editor, sidebars, tabs, cards and menus, with quiet `#3B4252` borders between them.
 - **Nord Midnight Light** (light): Nord's Snow Storm and Polar Night colors on one background, `#E5E9F0`, with syntax colors darkened so each one meets WCAG AA contrast (4.5:1).
+- **Nord Midnight Frameless** and **Nord Midnight Frameless Light**: the same colors in an islands layout. The editor, terminal, sidebars and active tab keep the theme background. The tab strips and the seams between split panels get a darker frame color. Dividers take the color of the surface they sit on, so no lines show between panels. Menus and popovers keep their outline.
 
 Each theme comes with matching terminal colors.
 
@@ -29,9 +30,17 @@ Each theme comes with matching terminal colors.
 
 ![Nord Midnight Light on an Orca chat with Claude: a message, tool activity with a diff, inline code, a code block and a link](images/chat-light.png)
 
+**Nord Midnight Frameless**
+
+![Nord Midnight Frameless in Orca: sidebars, editor and terminal as panels without divider lines, on a darker frame](images/frameless-dark.png)
+
+**Nord Midnight Frameless Light**
+
+![Nord Midnight Frameless Light in Orca: sidebars, editor and terminal as panels without divider lines, on a darker frame](images/frameless-light.png)
+
 ## Install
 
-In Orca, open Settings → Plugins, search for **Nord Midnight** and install it. Then choose **Nord Midnight** or **Nord Midnight Light** in Settings → Appearance. The matching terminal colors are offered alongside each theme.
+In Orca, open Settings → Plugins, search for **Nord Midnight** and install it. Then choose **Nord Midnight**, **Nord Midnight Light** or one of the Frameless themes in Settings → Appearance. The matching terminal colors are offered alongside each theme.
 
 ## Colors
 
@@ -61,6 +70,19 @@ Chat colors:
 Code blocks in the dark chat sit on the editor's `#1c1e21`, a step below the chat background (Orca lightens the chat to about `#26282c`), and inline code gets a raised chip. In the light chat both are a lighter `#eceff4` well. Every chat color meets the 4.5:1 contrast Orca requires, so none of them are dropped for its defaults.
 
 The chat uses these colors only while **Match terminal interface** is off in Settings → Appearance → Chat UI. With it on, Orca colors the chat from the terminal theme instead.
+
+The Frameless themes change only these colors:
+
+| Part | Nord Midnight Frameless | Nord Midnight Frameless Light |
+| --- | --- | --- |
+| Frame (tab strips, seams between split panels, settings page) | `#0e0f11` | `#ccd3df` |
+| Islands (editor, terminal, sidebars, active tab, cards, menus) | `#1c1e21` | `#e5e9f0` |
+| Dividers (borders, sidebar sections, settings rows) | `#1c1e21` | `#e5e9f0` |
+| Split divider | `#0e0f11` | `#ccd3df` |
+| Menu and popover outlines | `#3b4252` | `#c8d0dc` |
+| Your chat messages | `#2e3440` | `#e5e9f0` |
+
+Orca themes can set colors only. Corner radius and the space between panels come from Orca, so the panels stay square. Orca already rounds the active tab and the settings cards.
 
 Syntax colors in Nord Midnight Light:
 
