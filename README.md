@@ -81,6 +81,11 @@ The Frameless themes change only these colors:
 | Split divider | `#0e0f11` | `#ccd3df` |
 | Menu and popover outlines | `#3b4252` | `#c8d0dc` |
 | Your chat messages | `#2e3440` | `#e5e9f0` |
+| Chat code blocks and tool output | `#0e0f11` | `#eceff4` |
+| Chat selected text | `#eceff4` on `#434c5e` | `#2e3440` on `#9ba8be` |
+| Links | `#88c0d0` | `#36577c` |
+
+The chat sits on the frame color, so these chat colors change with it. Code blocks in the dark chat stay a step below the chat background. In the light chat, selected text needs a deeper `#9ba8be` to show on the `#ccd3df` frame, and links get a deeper `#36577c` to keep 4.5:1 contrast on it. All other chat colors are the same as in the main themes.
 
 Orca themes can set colors only. Corner radius and the space between panels come from Orca, so the panels stay square. Orca already rounds the active tab and the settings cards.
 
